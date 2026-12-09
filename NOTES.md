@@ -1,6 +1,9 @@
 # Snowball Dodger: Holiday Edition (standalone)
 
-Updated: Dec 9, 2026 (America/New_York). State: built and verified locally. NOT pushed, NOT published. No remote.
+Updated: Dec 9, 2026 (America/New_York). State: LIVE as of Dec 9, 2026, 5:40 PM ET. Public repo damnyoucode/snowball-dodger-k7q2x9mf, Pages from main / (root).
+Live URL: https://damnyoucode.github.io/snowball-dodger-k7q2x9mf/
+
+Verified live: page, game.js, leaderboard.js, leaderboard.css, board.js, names.js, robots.txt, manifest and icons all return 200; title is "Snowball Dodger: Holiday Edition"; headless browser run had no console errors and no outside requests.
 
 ## What it is
 A web-only holiday spin on Dart Dodger for Len and his son. Santa dodges snowballs from sunrise to midnight on a snowy mountain ledge.
@@ -24,7 +27,7 @@ Static HTML + canvas, no libraries, no CDNs, no external assets. Everything is d
 Serve folder (python3 -m http.server) and open /?nosplash=1&auto=1&god=1&t=4 (early) or t=255 (late). Shots in /workspace/lab-holiday-shots/.
 Scripts used: /workspace/holiday-build/shots.py, play.py.
 
-## Publish steps (needs Len's yes first)
+## Publish steps (done Dec 9, 2026, after Len's yes)
 1. Create a new GitHub repo with a hard-to-guess name (e.g. snowball-dodger-k7q2x9mf), public (free Pages needs public).
 2. git remote add origin https://github.com/damnyoucode/<repo>.git ; git push -u origin main
 3. Repo Settings > Pages > Deploy from branch main, folder / (root).
@@ -32,4 +35,4 @@ Scripts used: /workspace/holiday-build/shots.py, play.py.
 Note: robots.txt only works at a domain root, so on a project page the meta noindex is what protects it. The URL is unlisted, not secret.
 
 ## Next step
-Wait for Len's yes, then publish as above.
+Show Len the live URL. Any further change needs his yes before pushing.
